@@ -287,7 +287,6 @@ FLD source
 为了区分这两种长度，GNU汇编器使用FLDS加载单精度浮点数,FLDL加载双精度浮点数，
 类似FST用于获取FPU寄存器堆栈中顶部的值, 并且把这个值放到内存位置中,
 对于单精度使用FSTS, 对于双精度使用FSTL
-
 */
 
 void gc_movzx(int reg) {
