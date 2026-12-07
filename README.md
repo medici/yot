@@ -1,13 +1,14 @@
 # yot
 
 开源编程语言
-[yotlang.com](http://yotlang.com)
+
+[文档](docs/index.md)
 
 
 安装
 ============
 
-Mac(64bit) & Linux(64bit)
+Mac(64bit intel/amd) & Linux(64bit intel/amd)
 -----
 
 ```bash
@@ -42,4 +43,8 @@ Hello World
 Windows
 -----
 
+正在开发中。
+
+Mac(64bit m芯片) & Linux(64bit arm)
+-----
 正在开发中。
